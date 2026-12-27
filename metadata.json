@@ -1,0 +1,6 @@
+{
+  "name": "Twiggy Genie",
+  "description": "Full-stack Indian food discovery and ordering platform with strict diet, allergen, IST open-hours enforcement, Haversine ETA calculation, cart validation, and live order status simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
